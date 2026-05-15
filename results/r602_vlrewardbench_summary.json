@@ -1,0 +1,57 @@
+{
+  "unique_items": 1247,
+  "classify_counts": {
+    "agree": 722,
+    "reject": 521,
+    "other": 4
+  },
+  "dataset_counts": {
+    "povid": {
+      "agree": 311,
+      "reject": 136,
+      "other": 1
+    },
+    "reasoning_tasks": {
+      "agree": 152,
+      "reject": 163,
+      "other": 2
+    },
+    "rlaif-v": {
+      "agree": 117,
+      "reject": 116,
+      "other": 0
+    },
+    "rlhf-v": {
+      "agree": 35,
+      "reject": 33,
+      "other": 0
+    },
+    "vlfeedback": {
+      "agree": 6,
+      "reject": 4,
+      "other": 0
+    },
+    "wildvision-battle": {
+      "agree": 101,
+      "reject": 69,
+      "other": 1
+    }
+  },
+  "group_scores": {
+    "general": 59.44444444444444,
+    "hallucination": 61.898395721925134,
+    "reasoning": 48.25396825396825
+  },
+  "overall_accuracy": 58.085277554304106,
+  "macro_average": 56.532269473445936,
+  "checkpoint": "./checkpoints/scalar_reward_r602_tiles6_len3072_0514",
+  "data": "./data/VL-RewardBench/test_reward_eval.jsonl",
+  "output": "./outputs/reward_eval/r602_tiles6_len3072_vlrb_len3072.jsonl",
+  "elapsed_sec": 366.12953758239746,
+  "max_memory_allocated_gb": 8.22252893447876,
+  "input_size": 448,
+  "max_tiles": 6,
+  "max_length": 3072,
+  "batch_pairs": 1,
+  "pooling_strategy": "last_token"
+}

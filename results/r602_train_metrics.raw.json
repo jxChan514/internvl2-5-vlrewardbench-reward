@@ -1,0 +1,64 @@
+{
+  "config": {
+    "model_path": "./models/InternVL2_5-2B",
+    "data_path": "./data/reward_train/processed/reward_train_v4_mix_7k.jsonl",
+    "output_dir": "./checkpoints/scalar_reward_r602_tiles6_len3072_0514",
+    "train_samples": 6500,
+    "eval_samples": 500,
+    "batch_pairs": 1,
+    "grad_accum_steps": 8,
+    "max_steps": 812,
+    "max_epochs": 1,
+    "lr": 1e-05,
+    "weight_decay": 0.0,
+    "warmup_ratio": 0.03,
+    "max_length": 3072,
+    "input_size": 448,
+    "max_tiles": 6,
+    "seed": 42,
+    "train_mode": "lora_head",
+    "pooling_strategy": "last_token",
+    "use_lora": true,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_target_modules": "wqkv,wo,w1,w2,w3",
+    "gradient_checkpointing": true,
+    "use_flash_attn": true,
+    "dtype": "torch.bfloat16",
+    "teacher_margin_loss_weight": 0.0,
+    "teacher_margin_scale": 0.2,
+    "teacher_margin_clip": 10.0
+  },
+  "param_stats": {
+    "trainable_params": 15730689,
+    "total_params": 2221485057,
+    "lora_trainable_params": 15728640
+  },
+  "num_total_rows": 6922,
+  "num_train_rows": 6500,
+  "num_eval_rows": 422,
+  "device": "cuda:0",
+  "eval_before": {
+    "loss": 1.1841767370475729,
+    "accuracy": 0.41706161137440756,
+    "mean_margin": -0.42160887514810425,
+    "num_pairs": 422,
+    "teacher_margin_distill_loss": 1.5022028403077607,
+    "student_teacher_margin_corr": -0.18279774968959742
+  },
+  "eval_after": {
+    "loss": 1.1389307798221884,
+    "accuracy": 0.42417061611374407,
+    "mean_margin": -0.36033496585502445,
+    "num_pairs": 422,
+    "teacher_margin_distill_loss": 1.4477313701941597,
+    "student_teacher_margin_corr": -0.16979886553249168
+  },
+  "train": {
+    "global_step": 812,
+    "micro_step": 6496,
+    "max_memory_allocated_gb": 8.35052490234375,
+    "elapsed_sec": 2520.420684337616
+  }
+}

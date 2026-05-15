@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+peft
+pillow
+safetensors
+tqdm
+datasets
+pandas
+numpy
+

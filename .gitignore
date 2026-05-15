@@ -1,0 +1,25 @@
+# Local data and large artifacts
+data/
+models/
+checkpoints/
+outputs/
+logs/
+wandb/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
